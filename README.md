@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Ontology](https://palantir.com)**  
-
-  Flagship operational semantic layer mapping enterprise datasets, models, and workflows into real-world business Objects, Properties, Links, and Actions powering operational apps and AIP agents.
-
-
-
-- **[Stardog](https://stardog.com)**  
-
-  Enterprise Knowledge Graph and semantic data fabric uniting W3C RDF/OWL inference reasoning, virtualized SQL/NoSQL graph querying, and Voicebox LLM natural-language access.
-
-
-
-- **[Neo4j AuraDB & Knowledge Graph](https://neo4j.com)**  
-
-  Leading cloud native property graph platform combining Cypher declarative querying, Graph Data Science, native vector indexes, and LLM knowledge graph builders.
-
-
-
-- **[TopBraid EDG (TopQuadrant)](https://topquadrant.com)**  
-
-  Enterprise Data Governance and semantic ontology management platform built natively on W3C standards (RDF, OWL, SHACL, SKOS, SPARQL) for taxonomies, reference data, and lineage.
-
-
-
-- **[PoolParty Semantic Suite](https://poolparty.biz)**  
-
-  Enterprise taxonomy, ontology, and knowledge graph management platform combining SKOS/OWL modeling with NLP text mining and semantic AI enrichment.
-
-
-
-- **[Metaphor Data](https://metaphor.io)**  
-
-  Modern active metadata and semantic governance platform uniting technical lineage with crowdsourced business glossaries, KPI definitions, and AI-assisted data discovery.
-
-
-
-- **[Atlan](https://atlan.com)**  
-
-  Active metadata platform and collaborative semantic workspace connecting business glossaries, metric definitions, column-level lineage, and automated governance across modern data stacks.
-
-
-
-- **[dbt Semantic Layer (powered by MetricFlow)](https://getdbt.com)**  
-
-  Cloud analytics engineering semantic layer allowing data teams to define canonical dimensions, entities, and metrics once in YAML/SQL and query them consistently across BI tools.
-
-
-
-- **[Cube Cloud](https://cube.dev)**  
-
-  Managed universal semantic layer and headless BI platform offering centralized metric modeling, intelligent pre-aggregations, row-level security, and SQL/REST/GraphQL APIs.
-
-
-
-- **[AtScale](https://atscale.com)**  
-
-  Enterprise semantic layer platform providing multidimensional OLAP modeling, MDX/DAX/SQL compatibility (Excel, Power BI, Tableau), and autonomous query acceleration over cloud warehouses.
+| Platform | Description | Pricing (Starting Tier) | Free Tier / Trial Limit | Company Size (Valuation / Revenue) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Foundry Ontology](https://palantir.com)** | Flagship operational semantic layer mapping enterprise datasets, models, and workflows into real-world business Objects, Properties, Links, and Actions powering operational apps and AIP agents. | ~$250,000+/yr (enterprise contracts) | No free-forever tier; limited G-Cloud/sandbox pilot (e.g., £1 trial <3 months) & AIP Bootcamps | ~$370B–$530B Market Cap (~$4.48B FY25 revenue) |
+| **[dbt Semantic Layer (powered by MetricFlow)](https://getdbt.com)** | Cloud analytics engineering semantic layer allowing data teams to define canonical dimensions, entities, and metrics once in YAML/SQL and query them consistently across BI tools. | $100/developer/mo (Starter, up to 5 seats) + ~$0.075/queried metric | Free Developer plan: 1 seat, 3,000 builds/mo, 1 project (Semantic Layer excluded; requires Starter+) | $4.2B valuation (dbt Labs, >$100M ARR) |
+| **[Neo4j AuraDB & Knowledge Graph](https://neo4j.com)** | Leading cloud native property graph platform combining Cypher declarative querying, Graph Data Science, native vector indexes, and LLM knowledge graph builders. | ~$65/GB/mo (AuraDB Professional) | AuraDB Free: 200K nodes, 400K relationships, 1 instance, auto-pauses after 72h inactivity | ~$2B valuation (>$200M ARR) |
+| **[Atlan](https://atlan.com)** | Active metadata platform and collaborative semantic workspace connecting business glossaries, metric definitions, column-level lineage, and automated governance across modern data stacks. | ~$120,000/yr starting (Marketplace baseline; $50K–$150K+/yr typical) | No self-serve free tier; guided PoC / demo upon request | $750M valuation (>$200M raised) |
+| **[AtScale](https://atscale.com)** | Enterprise semantic layer platform providing multidimensional OLAP modeling, MDX/DAX/SQL compatibility (Excel, Power BI, Tableau), and autonomous query acceleration over cloud warehouses. | ~$50,000/yr starting (DSO consumption-based enterprise) | No self-serve free tier; scheduled PoC / guided demo upon request | ~$250M–$310M+ valuation (~$25M–$30M ARR) |
+| **[Stardog](https://stardog.com)** | Enterprise Knowledge Graph and semantic data fabric uniting W3C RDF/OWL inference reasoning, virtualized SQL/NoSQL graph querying, and Voicebox LLM natural-language access. | Usage-based on AWS Marketplace / quote-based enterprise | Free Cloud/Local: 1-yr renewable license, up to 1M edges / 10 GB storage, no HA/SSO | ~$134M–$188M valuation (~$27M ARR) |
+| **[Cube Cloud](https://cube.dev)** | Managed universal semantic layer and headless BI platform offering centralized metric modeling, intelligent pre-aggregations, row-level security, and SQL/REST/GraphQL APIs. | $40/developer/mo + ~$0.10/CCU ($99/mo min spend, Starter) | Free forever: 2 single-instance deployments, 1 API instance/dep, 2 workers/dep, 1,000 queries/day | ~$47M–$49M raised (~$8M–$11.5M ARR) |
+| **[PoolParty Semantic Suite](https://poolparty.biz)** | Enterprise taxonomy, ontology, and knowledge graph management platform combining SKOS/OWL modeling with NLP text mining and semantic AI enrichment. | Quote-based enterprise; Semantic AI Starter Kit paid pilot | No self-serve free tier; free pilot software licenses via Starter Kit + public sandboxes/Academy | ~$15M–$20M ARR (merged into Graphwise) |
+| **[TopBraid EDG (TopQuadrant)](https://topquadrant.com)** | Enterprise Data Governance and semantic ontology management platform built natively on W3C standards (RDF, OWL, SHACL, SKOS, SPARQL) for taxonomies, reference data, and lineage. | Quote-based enterprise (per user/module) | No free-forever tier; evaluation free trial license upon request | ~$4.1M ARR (private) |
+| **[Metaphor Data](https://metaphor.io)** | Modern active metadata and semantic governance platform uniting technical lineage with crowdsourced business glossaries, KPI definitions, and AI-assisted data discovery. | Enterprise custom (folded into KPMG Velocity suite) | No self-serve free tier or trial; demo/consultation via KPMG | ~$880K ARR ($10.3M raised; acquired by KPMG) |
 
 
 
